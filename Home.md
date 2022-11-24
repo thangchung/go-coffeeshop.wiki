@@ -1,10 +1,17 @@
 # Golang 
-- DDD in Go: https://github.com/d3ta-go/docs/blob/main/en/docs/ddd-reference/overview.md <= very good summary and concepts
+
+## Project structure
+- [project-layout](https://github.com/golang-standards/project-layout)
+- [repository-structure](https://peter.bourgon.org/go-best-practices-2016/#repository-structure)
+- [go-build-template](https://github.com/thockin/go-build-template)
+
+## Others
+- [go-wiki](https://github.com/golang/go/wiki/Articles#general)- DDD in Go: https://github.com/d3ta-go/docs/blob/main/en/docs/ddd-reference/overview.md <= very good summary and concepts
 - OOP concepts: https://github.com/MaksimDzhangirov/oop-go/tree/master/docs
 
 # Trouble shooting
-## Package
 
+## Package
 
 ```go
 go get -u github.com/ilyakaznacheev/cleanenv
