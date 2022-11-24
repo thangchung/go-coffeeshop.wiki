@@ -3,6 +3,13 @@
 - OOP concepts: https://github.com/MaksimDzhangirov/oop-go/tree/master/docs
 
 # Trouble shooting
+## Package
+
+
+```go
+go get -u github.com/ilyakaznacheev/cleanenv
+```
+
 ## Connect to the app running on the host machine in `docker-from-docker` feature
 
 From the host machine, Ubuntu 22.04 here, type:
