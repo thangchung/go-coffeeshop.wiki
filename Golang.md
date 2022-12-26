@@ -53,3 +53,26 @@ Then set the breaking points and start to debug it with `dlv` which has already 
 
 ![image](https://user-images.githubusercontent.com/422341/194006233-d81b7c1d-d89f-4cd6-a8fa-94ec6edca37b.png)
 
+## DI with wire
+
+// overcome VarArgs in wire
+
+// variadic-functions => https://gobyexample.com/variadic-functions
+
+```golang
+func initApp(
+
+	ctx context.Context,
+	cfg *config.Config,
+	pg *postgres.Postgres,
+	amqpConn *amqp.Connection,
+	opts1 []pkgConsumer.Option,
+	opts []pkgPublisher.Option,
+) (*App, error) {
+
+	// abc := make([]pkgPublisher.Option, 0)
+	// abc = append(abc, pkgPublisher.ExchangeName(""))
+	// abc = append(abc, pkgPublisher.BindingKey(""))
+
+	panic(wire.Build(New, pkgPublisher.RabbitMQProviderSet, pkgConsumer.ConsumerProviderSet, eventhandlers.BaristaOrderedEventHandlerSet))
+}``` 
